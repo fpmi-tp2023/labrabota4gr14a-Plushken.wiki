@@ -1,1 +1,1 @@
-Welcome to the labrabota4gr14a-Plushken wiki!
+Wiki для Задания 5. Разработка спецификации проекта на языке UML
